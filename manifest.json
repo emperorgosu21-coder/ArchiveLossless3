@@ -1,0 +1,12 @@
+
+{
+  "id": "in.kouzu.archive.lossless",
+  "name": "Archive Lossless 3",
+  "version": "3.0.0",
+  "resources": [
+    "search",
+    "stream"
+  ],
+  "allowDownloads": 1,
+  "checkValidLossless": 0
+}
